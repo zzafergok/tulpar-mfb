@@ -1,0 +1,38 @@
+include: package:very_good_analysis/analysis_options.yaml
+
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+
+linter:
+  rules:
+    # These overrides are intentional template decisions.
+    # Teams adopting this template should review each override and re-enable
+    # rules that fit their own standards.
+
+    # Rationale: Relative imports are acceptable within feature modules and reduce verbosity for co-located files.
+    always_use_package_imports: false
+
+    # Rationale: Positional boolean parameters can simplify widget constructors when the meaning is clear from context.
+    avoid_positional_boolean_parameters: false
+
+    # Rationale: Directives ordering is often handled by IDE auto-formatters, and rigid rules can sometimes group imports sub-optimally.
+    directives_ordering: false
+
+    # Rationale: Single-member abstract classes are common for specialized use cases and shouldn't be forced into functions.
+    one_member_abstracts: false
+
+    # Rationale: This is an application template, not a published package; mandatory API docs would add unnecessary noise.
+    public_member_api_docs: false
+
+    # Rationale: Modern editors and wide screens make the 80-character limit unnecessarily restrictive for deeply nested widget trees.
+    lines_longer_than_80_chars: false
+
+    # Rationale: Some dynamic calls are necessary for framework-level abstractions and when handling unstructured JSON data.
+    avoid_dynamic_calls: false
+
+    # Note: prefer_const_constructors re-enabled as it is compatible with Riverpod and Freezed and is a Flutter performance best practice.
+
+    # Rationale: Developers may prefer grouping dependencies by functional area rather than strict alphabetical order.
+    sort_pub_dependencies: false

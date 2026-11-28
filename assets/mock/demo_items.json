@@ -1,0 +1,23 @@
+[
+  {
+    "id": "item-001",
+    "title": "Bootstrap application shell",
+    "summary": "Tiny entrypoints, isolated bootstrap, and provider overrides.",
+    "isEnabled": true,
+    "updatedAt": "2026-03-19T10:00:00.000Z"
+  },
+  {
+    "id": "item-002",
+    "title": "Add feature-first clean boundaries",
+    "summary": "Separate data, domain, and presentation inside each feature.",
+    "isEnabled": true,
+    "updatedAt": "2026-03-19T10:30:00.000Z"
+  },
+  {
+    "id": "item-003",
+    "title": "Ship tests and CI defaults",
+    "summary": "Unit, widget, integration smoke tests and CI workflow included.",
+    "isEnabled": false,
+    "updatedAt": "2026-03-19T11:00:00.000Z"
+  }
+]

@@ -185,4 +185,10 @@ Proje, "Sıfır Hata" politikası kapsamında kapsamlı test araçları sunar:
 
 ---
 
+## 📄 Lisans
+
+Bu proje [MIT Lisansı](LICENSE) altında lisanslanmıştır. Ticari veya kişisel tüm projelerinizde serbestçe kullanabilir, değiştirebilir ve dağıtabilirsiniz.
+
+---
+
 _Bu şablon, sürdürülebilir mobil uygulamalar geliştirmek için bir başlangıç değil, bir standarttır._

@@ -1,5 +1,5 @@
 name: tulpar_mfb
-description: TULPAR-MFB (Mobile + Flutter + Backend) — Production-grade, domain-agnostic Flutter template for REST/PostgreSQL backends.
+description: 'TULPAR-MFB: Node.js, Rust, Go veya Python tabanlı PostgreSQL REST/JWT backend servisleriyle uyumlu; Riverpod 3, GoRouter, Dio ve güvenli token yönetimi sunan production uyumlu Flutter mobil şablonu.'
 publish_to: 'none'
 version: 1.1.0+2
 

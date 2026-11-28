@@ -150,7 +150,7 @@ Bu doküman, projede görev alan AI ajanları ve geliştiriciler için temel mim
 - **Design Tokens & Hardcoded Değer Yasağı:**
   - Doğrudan `Color(0xFF...)` veya keyfi sayısal boşluk/font tanımlamak yasaktır.
   - Renkler: `Theme.of(context).colors` veya `AppColors`
-  - Boşluklar & Yarıçaplar: `Theme.of(context).spacing` veya `AppSpacingTheme` (veya `AppGap`)
+  - Boşluklar & Yarıçaplar: `Theme.of(context).spacing` veya `AppSpacingTheme` (ve `Gap`)
   - Tipografi: `Theme.of(context).textTheme`
 - **Klavye & Form Duyarlılığı:** Form ve metin girişi barındıran scroll edilebilir ekranlarda `AppKeyboardAwareScrollView` ve `AppKeyboardDismissOnTap` kullanılmalıdır.
 - **UI Durumları (State Handling):** Her ekranda loading (`AppSkeletonLoader`, `AppLoadingIndicator`), empty (`AppEmptyState`) ve error (`AppErrorState`) durumları eksiksiz tasarlanmalıdır.
@@ -316,3 +316,4 @@ Herhangi bir kod ekleme, silme veya refactoring işleminden sonra mutlaka aşağ
    ```bash
    flutter test
    ```
+   _(Alternatif olarak tüm adımları tek seferde çalıştırmak için `make quality` veya `sh scripts/quality.sh`, yeni modül üretmek için `sh scripts/new_feature.sh <ad>` kullanabilirsiniz.)_

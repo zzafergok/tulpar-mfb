@@ -107,11 +107,15 @@ flutter run --flavor development -t lib/main_development.dart \
   --dart-define=API_BASE_URL=https://dev.example.com
 ```
 
-### Kod Üretimi (Code Generation)
+### Kod Üretimi (Code Generation) & Makefile
 
 ```bash
-dart run build_runner build --delete-conflicting-outputs
+make bootstrap   # pub get + build_runner
+make codegen     # dart run build_runner build --delete-conflicting-outputs
+make quality     # codegen + format + analyze + test
 ```
+
+Yeni feature iskeleti üretmek için `sh scripts/new_feature.sh <feature_name>` script'ini kullanabilirsiniz.
 
 ### Sürüm Yönetimi (Release Automation)
 

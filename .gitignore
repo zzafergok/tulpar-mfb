@@ -11,6 +11,9 @@
 .svn/
 .swiftpm/
 migrate_working_dir/
+.playwright-mcp/
+.ruby-lsp/
+test_output.txt
 
 # Environment and secrets
 .env
@@ -19,19 +22,17 @@ migrate_working_dir/
 android/key.properties
 *.keystore
 *.jks
-GoogleService-Info.plist
-google-services.json
+*.p8
+*.p12
+*.key
+*.mobileprovision
 
-# IntelliJ related
+# IDE & FVM
 *.iml
 *.ipr
 *.iws
 .idea/
-
-# The .vscode folder contains launch configuration and tasks you configure in
-# VS Code which you may wish to be included in version control, so this line
-# is commented out by default.
-#.vscode/
+.fvm/
 
 # Flutter/Dart/Pub related
 **/doc/api/
@@ -42,11 +43,10 @@ google-services.json
 .pub-cache/
 .pub/
 /build/
+coverage/
 
-# Symbolication related
+# Symbolication & Obfuscation
 app.*.symbols
-
-# Obfuscation related
 app.*.map.json
 
 # Android Studio will place build artifacts here
